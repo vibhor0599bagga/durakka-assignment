@@ -59,7 +59,7 @@ pip install fastapi uvicorn sqlalchemy geoalchemy2 alembic psycopg2-binary
 uvicorn main:app --reload --port 8000
 ```
 
-API runs at [http://localhost:8000/docs](http://localhost:8000/docs).
+API runs at [https://durakka-assignment.onrender.com/docs](https://durakka-assignment.onrender.com/docs).
 
 ### 3. Frontend Setup
 
@@ -69,7 +69,7 @@ npm install
 npm run dev
 ```
 
-Dashboard runs at [http://localhost:5174](http://localhost:5174).
+Dashboard runs at [https://durakka-assignment.onrender.com/](https://durakka-assignment.onrender.com/).
 
 ## 🚀 CI/CD Pipeline Configuration
 
